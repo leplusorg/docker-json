@@ -24,10 +24,10 @@ RUN apk upgrade --no-cache \
     jq=1.8.2-r0 \
     miller=6.16.0-r7 \
     npm=11.12.1-r0 \
-    openssl=3.5.9-r0 \
+    openssl=3.5.9-r1 \
     pandoc-cli=3.10-r0 \
     pipx=1.14.0-r0 \
-    py3-pip=26.1.2-r0 \
+    py3-pip=26.1.2-r1 \
     python3=3.14.10-r2 \
     yq-go=4.53.3-r2 \
     && apk cache --no-cache clean \
