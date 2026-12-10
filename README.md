@@ -3,11 +3,11 @@
 Multi-platform Docker container with utilities to process JSON data (`jq`, `jsonlint`, `prettyjson`, `jose`, `json2yaml`...).
 
 [![Dockerfile](https://img.shields.io/badge/GitHub-Dockerfile-blue)](json/Dockerfile)
-[![Docker Build](https://github.com/leplusorg/docker-json/workflows/Docker/badge.svg)](https://github.com/leplusorg/docker-json/actions?query=workflow:"Docker")
+[![Docker Build](https://github.com/leplusorg/docker-json/actions/workflows/docker-build-push.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-json/actions?query=workflow:"Docker"+branch:main)
 [![Docker Stars](https://img.shields.io/docker/stars/leplusorg/json)](https://hub.docker.com/r/leplusorg/json)
 [![Docker Pulls](https://img.shields.io/docker/pulls/leplusorg/json)](https://hub.docker.com/r/leplusorg/json)
 [![Docker Version](https://img.shields.io/github/v/release/leplusorg/docker-json?sort=semver)](https://hub.docker.com/r/leplusorg/json)
-[![OpenSSF Best Practices](https://bestpractices.coreinfrastructure.org/projects/10070/badge)](https://bestpractices.coreinfrastructure.org/projects/10070)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/10070/badge)](https://www.bestpractices.dev/projects/10070)
 [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/leplusorg/docker-json/badge)](https://securityscorecards.dev/viewer/?uri=github.com/leplusorg/docker-json)
 
 ## Example without using the filesystem
