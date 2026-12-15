@@ -23,7 +23,7 @@ RUN apk upgrade --no-cache \
     jp=0.4.0-r0 \
     jq=1.8.2-r0 \
     miller=6.16.0-r7 \
-    npm=11.12.1-r0 \
+    npm=12.2.3-r0 \
     openssl=3.5.10-r0 \
     pandoc-cli=3.14-r0 \
     pipx=1.14.0-r0 \
