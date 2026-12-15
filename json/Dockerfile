@@ -27,7 +27,7 @@ RUN apk upgrade --no-cache \
     openssl=3.5.10-r0 \
     pandoc-cli=3.10-r0 \
     pipx=1.14.0-r0 \
-    py3-pip=26.1.2-r1 \
+    py3-pip=26.2.1-r1 \
     python3=3.14.11-r0 \
     yq-go=4.54.1-r1 \
     && apk cache --no-cache clean \
