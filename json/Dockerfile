@@ -19,7 +19,7 @@ RUN apk upgrade --no-cache \
     gawk=5.3.2-r2 \
     git=2.54.1-r0 \
     grep=3.12-r0 \
-    jose=14-r0 \
+    jose=15-r0 \
     jp=0.4.0-r0 \
     jq=1.8.2-r0 \
     miller=6.16.0-r7 \
