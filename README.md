@@ -1,6 +1,8 @@
 # JSON
 
-Multi-platform Docker container with utilities to process JSON data (`jq`, `jsonlint`, `prettyjson`, `jose`, `json2yaml`...).
+Multi-platform Docker image and GitHub Action with utilities to process, validate and convert JSON data and JWTs (`jq`, `jsonpath`, `prettyjson`, `jose`, `json2yaml`...).
+
+Use it as a [GitHub Action](#use-as-a-github-action) or as a [Docker image](https://hub.docker.com/r/leplusorg/json).
 
 [![Dockerfile](https://img.shields.io/badge/GitHub-Dockerfile-blue)](json/Dockerfile)
 [![Docker Build](https://github.com/leplusorg/docker-json/actions/workflows/docker-build-push.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-json/actions?query=workflow:"Docker"+branch:main)
