@@ -18,7 +18,7 @@ services:
         base64 --version # coreutils
         csvsql --version # csvkit
         curl --version # curl
-        dasel --version # dasel
+        dasel version # dasel
         echo | npx prettyjson # prettyjson
         git --version # git
         grep --version # grep
