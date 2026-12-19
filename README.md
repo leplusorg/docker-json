@@ -87,7 +87,7 @@ jobs:
           # could read it from the mounted workspace.
           persist-credentials: false
       - name: Pretty-print JSON
-        uses: leplusorg/docker-json@v3.25.0
+        uses: leplusorg/docker-json@18daf58c457cfa8adc862600e8f48e20a055e179 # v3.25.0
         with:
           args: jq . input.json > output.json
 ```
@@ -108,7 +108,7 @@ its output, enable it explicitly:
 
 ```yaml
 - name: Pretty-print JSON
-  uses: leplusorg/docker-json@v3.25.0
+  uses: leplusorg/docker-json@18daf58c457cfa8adc862600e8f48e20a055e179 # v3.25.0
   with:
     network: default
     args: jq . input.json > output.json
@@ -136,10 +136,11 @@ The action runs the `leplusorg/json` image matching the release you pin it to:
 reads the version from its own code (the base image version in
 [`json/Dockerfile`](json/Dockerfile), which is also what names each release),
 so pinning to the release's full commit SHA works the same way and is the
-safest option, since a SHA cannot be moved like a tag can:
+safest option, since a SHA cannot be moved like a tag can. That is the form the
+examples above use:
 
 ```yaml
-- uses: leplusorg/docker-json@<full commit SHA of the release> # v3.25.0
+- uses: leplusorg/docker-json@18daf58c457cfa8adc862600e8f48e20a055e179 # v3.25.0
 ```
 
 Because the image version, the GitHub release and the Git tag are always the
