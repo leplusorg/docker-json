@@ -30,4 +30,20 @@ jobs:
             CC0-1.0,
             MIT,
             MIT-0
+          # Dependencies of the pipx apps whose license is not in
+          # allow-licenses, accepted after review: they are installed
+          # unmodified as separate tools in the image. The purls have no
+          # version, so updates pass the check, while a new dependency with
+          # such a license still fails it.
+          # - defusedxml: PSF-2.0, permissive.
+          # - et-xmlfile: MIT, with Python-2.0 parts, permissive.
+          # - text-unidecode: Artistic-1.0-Perl or GPL, shipped unmodified.
+          # - typing-extensions: PSF-2.0, permissive.
+          # - xlrd: BSD, with an advertising clause.
+          allow-dependencies-licenses: >-
+            pkg:pypi/defusedxml,
+            pkg:pypi/et-xmlfile,
+            pkg:pypi/text-unidecode,
+            pkg:pypi/typing-extensions,
+            pkg:pypi/xlrd
           comment-summary-in-pr: always

@@ -1,3 +1,0 @@
-csvkit==2.2.0
-jsonfmt==0.2.8
-remarshal==2.1.5
