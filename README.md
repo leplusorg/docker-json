@@ -87,7 +87,7 @@ jobs:
           # could read it from the mounted workspace.
           persist-credentials: false
       - name: Pretty-print JSON
-        uses: leplusorg/docker-json@18daf58c457cfa8adc862600e8f48e20a055e179 # v3.25.0
+        uses: leplusorg/docker-json@24f955d4bdc850dfd5a8a70c99c999299aa3b25e # v2027.1.0
         with:
           args: jq . input.json > output.json
 ```
@@ -108,7 +108,7 @@ its output, enable it explicitly:
 
 ```yaml
 - name: Pretty-print JSON
-  uses: leplusorg/docker-json@18daf58c457cfa8adc862600e8f48e20a055e179 # v3.25.0
+  uses: leplusorg/docker-json@24f955d4bdc850dfd5a8a70c99c999299aa3b25e # v2027.1.0
   with:
     network: default
     args: jq . input.json > output.json
@@ -139,13 +139,13 @@ SHA works the same way and is the safest option, since a SHA cannot be moved
 like a tag can. That is the form the examples above use:
 
 ```yaml
-- uses: leplusorg/docker-json@18daf58c457cfa8adc862600e8f48e20a055e179 # v3.25.0
+- uses: leplusorg/docker-json@24f955d4bdc850dfd5a8a70c99c999299aa3b25e # v2027.1.0
 ```
 
 Because the image version, the GitHub release and the Git tag are always the
 same value, pinning the action gives you a reproducible tool set without any
 extra configuration, and Dependabot or Renovate can update the pin (using the
-trailing `# v3.25.0` comment) with nothing else to keep in sync.
+trailing `# v2027.1.0` comment) with nothing else to keep in sync.
 
 Versions are calendar versions, `YYYY.M.PATCH`: the image is released every
 month with the package updates merged since the previous release, and the patch
